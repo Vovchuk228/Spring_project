@@ -1,0 +1,146 @@
+body {
+    background-image: linear-gradient(white 90%, rgb(150, 130, 238) 100%);
+    margin-bottom: 0;
+}
+
+header {
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    background-color: rgb(26, 1, 165);
+    border: 3px solid black;
+    
+}
+
+.cl{
+   background-color: white;
+   border-radius: 5px; 
+   border: 3px solid #000000; 
+}
+
+
+
+main {
+    text-align: center;
+}
+
+main p {
+    border: 3px solid black;
+    background-color: rgb(4, 0, 211);
+    color: white;
+    width: 60%;
+    margin-top: -2px;
+}
+
+div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.image {
+    height: 300px;
+    width: 500px;
+    position: relative;
+    z-index: -1;
+    top: -300px;
+}
+
+article {
+    position: relative;
+    top: -300px;
+}
+
+footer i {
+    background-color: #0b019c;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+
+img:hover {
+    transform: scale(1.5);
+    box-shadow: 16px 16px 20px rgba(0, 0, 0, 0.685);
+    transition: all 0.5s linear;
+}
+
+footer p {
+    border-left: 2px dotted black;
+    padding: 2px;
+    line-height: 30px;
+}
+
+footer span {
+    background-color: #0b019c;
+    color: white;
+    border: 2px solid black;
+    border-radius: 3px;
+    padding: 1px;
+}
+
+aside {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+background: rgba(28, 2, 172, 0.281);
+backdrop-filter: blur(10px);
+border: 2px solid black;
+border-radius: 25px;
+}
+
+
+
+aside img {
+height: 200px;
+width: 200px;
+margin: 4px;
+transition: all 0.5s linear;
+}
+
+h2:hover {
+    display: inline-block;
+    transform:  rotate(20deg);
+    transition: all .3s ease;
+}
+
+.rar:hover {
+    transform: scale(1.2);
+    box-shadow: 16px 16px 20px rgba(0, 0, 0, 0.685);
+}
+
+.cosmoc {
+    margin-top: -300px;
+    
+}
+
+.cosmonavt {
+    width: 200px;
+    height: 250px;
+    z-index: -1;
+    margin-top: -200px;
+    position: relative;
+    left: 40%;
+}
+
+.cosmonavt2 {
+    width: 200px;
+    height: 250px;
+    z-index: -1;
+    margin-top: -200px;
+    position: relative;
+    left: -40%;
+}
+
+.cosmonavt3 {
+    width: 100px;
+    height: 100px;
+    z-index: -1;
+    margin-top: -100px;
+    position: relative;
+    
+}
+
+
+
